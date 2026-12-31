@@ -30,7 +30,7 @@
     "archived": false
   },
   "nixos-cava": {
-    "stars": 0,
+    "stars": 1,
     "forks": 0,
     "archived": false
   },
@@ -170,8 +170,8 @@
     "archived": false
   },
   "freeCodeCamp/freeCodeCamp": {
-    "stars": 460715,
-    "forks": 46900,
+    "stars": 460740,
+    "forks": 46914,
     "archived": false
   },
   "Racketlon17/2d-collision-simulator": {
