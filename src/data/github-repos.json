@@ -1,6 +1,6 @@
 {
   "nixos": {
-    "stars": 5,
+    "stars": 6,
     "forks": 4,
     "archived": false
   },
@@ -170,8 +170,8 @@
     "archived": false
   },
   "freeCodeCamp/freeCodeCamp": {
-    "stars": 460740,
-    "forks": 46914,
+    "stars": 460770,
+    "forks": 46916,
     "archived": false
   },
   "Racketlon17/2d-collision-simulator": {
